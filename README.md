@@ -11,6 +11,8 @@
 
 Jekyll-Pagefind is a plugin that runs the Pagefind binary for a Jekyll site.
 
+The platform-specific gems bundle Pagefind **1.6.0**. The gem and Pagefind have independent version numbers: the gem version is defined in `lib/version.rb`, while the Pagefind version comes from the prebuilt binaries committed under `assets/`, with no separate version declaration in the gemspec or build scripts. To update Pagefind, replace the binaries for all supported platforms with those from the same [Pagefind release](https://github.com/Pagefind/pagefind/releases), then publish a new gem version. Installing or updating the gem selects the bundled Pagefind version; it does not download the latest Pagefind separately.
+
 > [!IMPORTANT]
 > Please use plugin gem version `>= 0.3.3`.
 > Before that versions are incompatible with current API.
@@ -271,7 +273,7 @@ To enable it on RubyGems.org for this repo:
 
 1. Open the `jekyll-pagefind` gem page.
 2. Go to `Trusted publishers`.
-3. Create a publisher with repository `phothinmg/jekyll-pagefind`, workflow filename `release.yml`, and environment `release`.
+3. Create a publisher with repository `phothinmg/jekykll-pagefind`, workflow filename `release.yml`, and environment `release`.
 
 After that, pushing a tag like `v0.3.2` will run `.github/workflows/release.yml` and publish all built gems without a stored API token or manual OTP entry.
 
@@ -285,7 +287,7 @@ After that, pushing a tag like `v0.3.2` will run `.github/workflows/release.yml`
 - `assets/windows-x64` -> `x64-mingw32`, `x64-mingw-ucrt`
 - `assets/windows-arm64` -> `arm64-mingw32`, `arm64-mingw-ucrt`
 
-Bug reports and pull requests are welcome on GitHub at <https://github.com/phothinmg/jekyll-pagefind>. This project is intended to be a safe, welcoming space for collaboration, and contributors are expected to adhere to the [code of conduct](https://github.com/phothinmg/jekyll-pagefind/blob/master/CODE_OF_CONDUCT.md).
+Bug reports and pull requests are welcome on GitHub at <https://github.com/phothinmg/jekykll-pagefind>. This project is intended to be a safe, welcoming space for collaboration, and contributors are expected to adhere to the [code of conduct](https://github.com/phothinmg/jekykll-pagefind/blob/master/CODE_OF_CONDUCT.md).
 
 ## License
 

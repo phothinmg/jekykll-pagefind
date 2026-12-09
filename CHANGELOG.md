@@ -2,7 +2,12 @@
 
 ## [Unreleased]
 
-## [0.4.0]
+## [0.4.0] - 2026-12-09
+
+### Changed
+
+- Updated the bundled Pagefind binaries for all supported platforms to version 1.6.0.
+- Corrected the repository links in the README.
 
 ## [0.3.3]
 ### Changed

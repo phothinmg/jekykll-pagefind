@@ -9,7 +9,7 @@ build-all:
 	bash bin/build-platform-gems all
 
 smoke-test:
-	bash bin/smoke-test
+	bash bin/smoke_test
 
 publish:
 	bash bin/publish

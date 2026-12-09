@@ -273,9 +273,9 @@ To enable it on RubyGems.org for this repo:
 
 1. Open the `jekyll-pagefind` gem page.
 2. Go to `Trusted publishers`.
-3. Create a publisher with repository `phothinmg/jekykll-pagefind`, workflow filename `release.yml`, and environment `release`.
+3. Create a publisher with repository `phothinmg/jekyll-pagefind`, workflow filename `release.yml`, and environment `release`.
 
-After that, pushing a tag like `v0.3.2` will run `.github/workflows/release.yml` and publish all built gems without a stored API token or manual OTP entry.
+After that, create and publish a GitHub Release for the `v0.4.0` tag. Publishing the release runs `.github/workflows/release.yml` and publishes all built gems without a stored API token or manual OTP entry.
 
 `bin/build-platform-gems` currently maps these asset folders to RubyGems platforms:
 
@@ -287,7 +287,7 @@ After that, pushing a tag like `v0.3.2` will run `.github/workflows/release.yml`
 - `assets/windows-x64` -> `x64-mingw32`, `x64-mingw-ucrt`
 - `assets/windows-arm64` -> `arm64-mingw32`, `arm64-mingw-ucrt`
 
-Bug reports and pull requests are welcome on GitHub at <https://github.com/phothinmg/jekykll-pagefind>. This project is intended to be a safe, welcoming space for collaboration, and contributors are expected to adhere to the [code of conduct](https://github.com/phothinmg/jekykll-pagefind/blob/master/CODE_OF_CONDUCT.md).
+Bug reports and pull requests are welcome on GitHub at <https://github.com/phothinmg/jekyll-pagefind>. This project is intended to be a safe, welcoming space for collaboration, and contributors are expected to adhere to the [code of conduct](https://github.com/phothinmg/jekyll-pagefind/blob/main/CODE_OF_CONDUCT.md).
 
 ## License
 
@@ -295,4 +295,4 @@ The gem is available as open source under the terms of the [MIT License](https:/
 
 ## Code of Conduct
 
-Everyone interacting in the Jekyll::Pagefind project's codebase, issue trackers, chat rooms, and mailing lists is expected to follow the [code of conduct](https://github.com/phothinmg/jekyll-pagefind/blob/master/CODE_OF_CONDUCT.md).
+Everyone interacting in the Jekyll::Pagefind project's codebase, issue trackers, chat rooms, and mailing lists is expected to follow the [code of conduct](https://github.com/phothinmg/jekyll-pagefind/blob/main/CODE_OF_CONDUCT.md).

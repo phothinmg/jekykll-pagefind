@@ -35,8 +35,8 @@ Gem::Specification.new do |spec|
   spec.required_ruby_version = ">= 3.1.0"
   spec.metadata["rubygems_mfa_required"] = "true"
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "https://github.com/phothinmg/jekykll-pagefind"
-  spec.metadata["changelog_uri"] = "https://github.com/phothinmg/jekykll-pagefind/blob/main/CHANGELOG.md"
+  spec.metadata["source_code_uri"] = "https://github.com/phothinmg/jekyll-pagefind"
+  spec.metadata["changelog_uri"] = "https://github.com/phothinmg/jekyll-pagefind/blob/main/CHANGELOG.md"
 
   spec.files = Dir.chdir(__dir__) do
     files = ["README.md", "LICENSE.txt", "lib/**/*", "jekyll-pagefind.gemspec"]
